@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "bach-prelude",
+  "revision": 0,
+  "clip": {
+    "id": "bach-prelude-clip",
+    "name": "Bach Arpeggio Motif",
+    "bpm": 104,
+    "timeSignature": [
+      4,
+      4
+    ],
+    "notes": [
+      {
+        "id": "b1",
+        "pitch": 60,
+        "velocity": 80,
+        "startBeat": 0,
+        "durationBeats": 0.5
+      },
+      {
+        "id": "b2",
+        "pitch": 64,
+        "velocity": 85,
+        "startBeat": 0.5,
+        "durationBeats": 0.5
+      },
+      {
+        "id": "b3",
+        "pitch": 67,
+        "velocity": 85,
+        "startBeat": 1,
+        "durationBeats": 0.5
+      },
+      {
+        "id": "b4",
+        "pitch": 72,
+        "velocity": 90,
+        "startBeat": 1.5,
+        "durationBeats": 0.5
+      },
+      {
+        "id": "b5",
+        "pitch": 76,
+        "velocity": 95,
+        "startBeat": 2,
+        "durationBeats": 0.5
+      },
+      {
+        "id": "b6",
+        "pitch": 67,
+        "velocity": 85,
+        "startBeat": 2.5,
+        "durationBeats": 0.5
+      },
+      {
+        "id": "b7",
+        "pitch": 72,
+        "velocity": 90,
+        "startBeat": 3,
+        "durationBeats": 0.5
+      },
+      {
+        "id": "b8",
+        "pitch": 76,
+        "velocity": 95,
+        "startBeat": 3.5,
+        "durationBeats": 0.5
+      },
+      {
+        "id": "b-bass1",
+        "pitch": 36,
+        "velocity": 100,
+        "startBeat": 0,
+        "durationBeats": 2
+      },
+      {
+        "id": "b-bass2",
+        "pitch": 43,
+        "velocity": 100,
+        "startBeat": 2,
+        "durationBeats": 2
+      }
+    ]
+  }
+}
