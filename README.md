@@ -1,7 +1,3 @@
-# Bach Arpeggio Motif
+# Music Studio
 
-Tempo: 104 BPM
-Total Notes: 10
-Standard MIDI: sequence.mid
-Sequence Data: sequence.json
-Exported from GemJam Music Studio.
+Self-contained runnable hash export with Babel Standalone.
